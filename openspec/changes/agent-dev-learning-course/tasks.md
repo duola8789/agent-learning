@@ -1,9 +1,9 @@
 ## 0. 项目初始化
 
-- [ ] 0.1 创建项目目录结构（docs/、exercises/、src/）
-- [ ] 0.2 初始化 TypeScript/Node.js 开发环境
-- [ ] 0.3 配置 API Key 环境变量（OpenAI/Anthropic）
-- [ ] 0.4 创建 README.md 说明项目目标和结构
+- [x] 0.1 创建项目目录结构（docs/、exercises/、src/）
+- [x] 0.2 初始化 TypeScript/Node.js 开发环境
+- [x] 0.3 配置 API Key 环境变量（OpenAI/Anthropic）
+- [x] 0.4 创建 README.md 说明项目目标和结构
 
 ## 1. Phase 0: 导论
 
